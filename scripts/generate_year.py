@@ -57,7 +57,7 @@ def generate_year(year, days):
             day_dir / "solution.java",
             f"// advent of code {year}: day {day:02d}\n\n"
             "class Solution {\n"
-            "    public static void main(string[] args) {\n"
+            "    public static void main(String[] args) {\n"
             "        // todo: implement solution\n"
             "    }\n"
             "}\n"
