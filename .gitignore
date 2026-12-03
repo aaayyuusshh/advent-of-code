@@ -4,3 +4,6 @@
 # Editor
 .vscode/
 .idea/
+
+# Ignore input.txt since aoc advises to not include provided inputs in repos
+**/input.txt
